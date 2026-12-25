@@ -7,6 +7,6 @@
   "dependencies": "",
   "outputFile": true,
   "ignore": [
-    "resources/test/**"
+    "resources/test/*"
   ]
 }
