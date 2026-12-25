@@ -3,7 +3,11 @@
   "author": {
     "name": "gesslar"
   },
-  "version": "2.5.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gesslar/Chatter.git"
+  },
+  "version": "2.5.1",
   "description": "Manage messages on channels in a separate window using GMCP.",
   "scripts": {
     "build": "npx -y @gesslar/muddy",
